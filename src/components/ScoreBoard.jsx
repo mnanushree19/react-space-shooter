@@ -1,6 +1,6 @@
 function ScoreBoard({ score, time }) {
   return (
-    <div className="score-board">
+    <div className="SScoreBoard">
       <div>
         <h2>Score</h2>
         <h1>{score}</h1>
